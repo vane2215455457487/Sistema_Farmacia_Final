@@ -1,0 +1,54 @@
+C:\Users\LENOVO\OneDrive - Universidad Privada del Norte\Escritorio\Proyecto Farmaacia\Proyecto_Farmacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.csproj.AssemblyReference.cache
+C:\Users\LENOVO\OneDrive - Universidad Privada del Norte\Escritorio\Proyecto Farmaacia\Proyecto_Farmacia\Proyecto_Farmacia\obj\Debug\Proyecto_Final_FP.Form_inicio_sesion.resources
+C:\Users\LENOVO\OneDrive - Universidad Privada del Norte\Escritorio\Proyecto Farmaacia\Proyecto_Farmacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.Properties.Resources.resources
+C:\Users\LENOVO\OneDrive - Universidad Privada del Norte\Escritorio\Proyecto Farmaacia\Proyecto_Farmacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.csproj.GenerateResource.cache
+C:\Users\LENOVO\OneDrive - Universidad Privada del Norte\Escritorio\Proyecto Farmaacia\Proyecto_Farmacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\OneDrive - Universidad Privada del Norte\Escritorio\Proyecto Farmaacia\Proyecto_Farmacia\Proyecto_Farmacia\bin\Debug\Proyecto_Farmacia.exe.config
+C:\Users\LENOVO\OneDrive - Universidad Privada del Norte\Escritorio\Proyecto Farmaacia\Proyecto_Farmacia\Proyecto_Farmacia\bin\Debug\Proyecto_Farmacia.exe
+C:\Users\LENOVO\OneDrive - Universidad Privada del Norte\Escritorio\Proyecto Farmaacia\Proyecto_Farmacia\Proyecto_Farmacia\bin\Debug\Proyecto_Farmacia.pdb
+C:\Users\LENOVO\OneDrive - Universidad Privada del Norte\Escritorio\Proyecto Farmaacia\Proyecto_Farmacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.exe
+C:\Users\LENOVO\OneDrive - Universidad Privada del Norte\Escritorio\Proyecto Farmaacia\Proyecto_Farmacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.pdb
+C:\Users\LENOVO\OneDrive - Universidad Privada del Norte\Escritorio\Proyecto Farmaacia\Proyecto_Farmacia\Proyecto_Farmacia\obj\Debug\SistemaFarmacia.Form_Almacen.resources
+C:\Users\LENOVO\OneDrive - Universidad Privada del Norte\Escritorio\Proyecto Farmaacia\Proyecto_Farmacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.Form_Admin.resources
+C:\Users\LENOVO\OneDrive - Universidad Privada del Norte\Escritorio\Proyecto Farmaacia\Proyecto_Farmacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.Form_Caja.resources
+C:\Users\LENOVO\OneDrive - Universidad Privada del Norte\Escritorio\Proyecto Farmaacia\Proyecto_Farmacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.Form_Productos.resources
+C:\Users\LENOVO\OneDrive - Universidad Privada del Norte\Escritorio\Proyecto Farmaacia\Proyecto_Farmacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.Form_Vencimiento.resources
+C:\Users\LENOVO\OneDrive - Universidad Privada del Norte\Escritorio\Proyecto Farmaacia\Proyecto_Farmacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.Form_CRUDProducto.resources
+C:\Users\LENOVO\OneDrive - Universidad Privada del Norte\Escritorio\Proyecto Farmaacia\Proyecto_Farmacia\bin\Debug\Proyecto_Farmacia.exe.config
+C:\Users\LENOVO\OneDrive - Universidad Privada del Norte\Escritorio\Proyecto Farmaacia\Proyecto_Farmacia\bin\Debug\Proyecto_Farmacia.exe
+C:\Users\LENOVO\OneDrive - Universidad Privada del Norte\Escritorio\Proyecto Farmaacia\Proyecto_Farmacia\bin\Debug\Proyecto_Farmacia.pdb
+C:\Users\LENOVO\OneDrive - Universidad Privada del Norte\Escritorio\Proyecto Farmaacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.csproj.AssemblyReference.cache
+C:\Users\LENOVO\OneDrive - Universidad Privada del Norte\Escritorio\Proyecto Farmaacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.Form_Admin.resources
+C:\Users\LENOVO\OneDrive - Universidad Privada del Norte\Escritorio\Proyecto Farmaacia\Proyecto_Farmacia\obj\Debug\SistemaFarmacia.Form_Almacen.resources
+C:\Users\LENOVO\OneDrive - Universidad Privada del Norte\Escritorio\Proyecto Farmaacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.Form_Caja.resources
+C:\Users\LENOVO\OneDrive - Universidad Privada del Norte\Escritorio\Proyecto Farmaacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.Form_CRUDProducto.resources
+C:\Users\LENOVO\OneDrive - Universidad Privada del Norte\Escritorio\Proyecto Farmaacia\Proyecto_Farmacia\obj\Debug\Proyecto_Final_FP.Form_inicio_sesion.resources
+C:\Users\LENOVO\OneDrive - Universidad Privada del Norte\Escritorio\Proyecto Farmaacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.Form_Productos.resources
+C:\Users\LENOVO\OneDrive - Universidad Privada del Norte\Escritorio\Proyecto Farmaacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.Form_Vencimiento.resources
+C:\Users\LENOVO\OneDrive - Universidad Privada del Norte\Escritorio\Proyecto Farmaacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.Properties.Resources.resources
+C:\Users\LENOVO\OneDrive - Universidad Privada del Norte\Escritorio\Proyecto Farmaacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.csproj.GenerateResource.cache
+C:\Users\LENOVO\OneDrive - Universidad Privada del Norte\Escritorio\Proyecto Farmaacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\OneDrive - Universidad Privada del Norte\Escritorio\Proyecto Farmaacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.exe
+C:\Users\LENOVO\OneDrive - Universidad Privada del Norte\Escritorio\Proyecto Farmaacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.pdb
+C:\Users\LENOVO\OneDrive - Universidad Privada del Norte\Escritorio\Proyecto Farmaacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.Form_Cliente.resources
+C:\Users\LENOVO\OneDrive - Universidad Privada del Norte\Escritorio\Proyecto Farmaacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.Form_Venta.resources
+C:\Users\LENOVO\OneDrive - Universidad Privada del Norte\Escritorio\Proyecto Farmaacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.Form_AgregarProductoVenta.resources
+C:\Users\SUMYT\Desktop\Proyecto Farmaacia\Proyecto Farmaacia\Proyecto_Farmacia\bin\Debug\Proyecto_Farmacia.exe.config
+C:\Users\SUMYT\Desktop\Proyecto Farmaacia\Proyecto Farmaacia\Proyecto_Farmacia\bin\Debug\Proyecto_Farmacia.exe
+C:\Users\SUMYT\Desktop\Proyecto Farmaacia\Proyecto Farmaacia\Proyecto_Farmacia\bin\Debug\Proyecto_Farmacia.pdb
+C:\Users\SUMYT\Desktop\Proyecto Farmaacia\Proyecto Farmaacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.csproj.AssemblyReference.cache
+C:\Users\SUMYT\Desktop\Proyecto Farmaacia\Proyecto Farmaacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.Form_AgregarProductoVenta.resources
+C:\Users\SUMYT\Desktop\Proyecto Farmaacia\Proyecto Farmaacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.Form_Cliente.resources
+C:\Users\SUMYT\Desktop\Proyecto Farmaacia\Proyecto Farmaacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.Form_Admin.resources
+C:\Users\SUMYT\Desktop\Proyecto Farmaacia\Proyecto Farmaacia\Proyecto_Farmacia\obj\Debug\SistemaFarmacia.Form_Almacen.resources
+C:\Users\SUMYT\Desktop\Proyecto Farmaacia\Proyecto Farmaacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.Form_Caja.resources
+C:\Users\SUMYT\Desktop\Proyecto Farmaacia\Proyecto Farmaacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.Form_CRUDProducto.resources
+C:\Users\SUMYT\Desktop\Proyecto Farmaacia\Proyecto Farmaacia\Proyecto_Farmacia\obj\Debug\Proyecto_Final_FP.Form_inicio_sesion.resources
+C:\Users\SUMYT\Desktop\Proyecto Farmaacia\Proyecto Farmaacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.Form_Productos.resources
+C:\Users\SUMYT\Desktop\Proyecto Farmaacia\Proyecto Farmaacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.Form_Vencimiento.resources
+C:\Users\SUMYT\Desktop\Proyecto Farmaacia\Proyecto Farmaacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.Form_Venta.resources
+C:\Users\SUMYT\Desktop\Proyecto Farmaacia\Proyecto Farmaacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.Properties.Resources.resources
+C:\Users\SUMYT\Desktop\Proyecto Farmaacia\Proyecto Farmaacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.csproj.GenerateResource.cache
+C:\Users\SUMYT\Desktop\Proyecto Farmaacia\Proyecto Farmaacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.csproj.CoreCompileInputs.cache
+C:\Users\SUMYT\Desktop\Proyecto Farmaacia\Proyecto Farmaacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.exe
+C:\Users\SUMYT\Desktop\Proyecto Farmaacia\Proyecto Farmaacia\Proyecto_Farmacia\obj\Debug\Proyecto_Farmacia.pdb

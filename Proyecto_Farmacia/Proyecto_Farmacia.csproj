@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{760BDC20-1900-45E7-BC63-3FCA60DE55A7}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Proyecto_Farmacia</RootNamespace>
+    <AssemblyName>Proyecto_Farmacia</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Capa_Datos\Cliente_Dao.cs" />
+    <Compile Include="Capa_Datos\Conexion.cs" />
+    <Compile Include="Capa_Datos\Producto_Dao.cs" />
+    <Compile Include="Capa_Datos\Usuario_DAO.cs" />
+    <Compile Include="Capa_Datos\Venta_Dao.cs" />
+    <Compile Include="Capa_Entidad\Cliente.cs" />
+    <Compile Include="Capa_Entidad\DetalleVenta.cs" />
+    <Compile Include="Capa_Entidad\Producto.cs" />
+    <Compile Include="Capa_Entidad\Usuario.cs" />
+    <Compile Include="Capa_Entidad\Venta.cs" />
+    <Compile Include="Form_AgregarProductoVenta.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_AgregarProductoVenta.Designer.cs">
+      <DependentUpon>Form_AgregarProductoVenta.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_Cliente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_Cliente.Designer.cs">
+      <DependentUpon>Form_Cliente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_Admin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_Admin.Designer.cs">
+      <DependentUpon>Form_Admin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_CRUDProducto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_CRUDProducto.Designer.cs">
+      <DependentUpon>Form_CRUDProducto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_Almacen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_Almacen.Designer.cs">
+      <DependentUpon>Form_Almacen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_Caja.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_Caja.Designer.cs">
+      <DependentUpon>Form_Caja.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_inicio_sesion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_inicio_sesion.Designer.cs">
+      <DependentUpon>Form_inicio_sesion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_Productos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_Productos.Designer.cs">
+      <DependentUpon>Form_Productos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_Vencimiento.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_Vencimiento.Designer.cs">
+      <DependentUpon>Form_Vencimiento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_Venta.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_Venta.Designer.cs">
+      <DependentUpon>Form_Venta.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Form_AgregarProductoVenta.resx">
+      <DependentUpon>Form_AgregarProductoVenta.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_Cliente.resx">
+      <DependentUpon>Form_Cliente.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_Admin.resx">
+      <DependentUpon>Form_Admin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_Almacen.resx">
+      <DependentUpon>Form_Almacen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_Caja.resx">
+      <DependentUpon>Form_Caja.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_CRUDProducto.resx">
+      <DependentUpon>Form_CRUDProducto.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_inicio_sesion.resx">
+      <DependentUpon>Form_inicio_sesion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_Productos.resx">
+      <DependentUpon>Form_Productos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_Vencimiento.resx">
+      <DependentUpon>Form_Vencimiento.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_Venta.resx">
+      <DependentUpon>Form_Venta.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <Content Include="Imagenes\Logo.png" />
+    <None Include="Logo\Logo.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
